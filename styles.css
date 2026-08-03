@@ -77,6 +77,19 @@ article:last-of-type {
   border-bottom: 0;
 }
 
+.section-content {
+  grid-column: 2;
+  max-width: 620px;
+}
+
+.section-content p {
+  margin: 0;
+}
+
+.section-content p + p {
+  margin-top: 16px;
+}
+
 h3 {
   margin: 0 0 8px;
   font-size: 1.15rem;
